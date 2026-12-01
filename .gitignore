@@ -1,0 +1,10 @@
+# Downloaded inputs and generated outputs (re-created by the notebook)
+gse205347_validation/
+wagyu_outputs/
+wagyu_validation_outputs/
+*.zip
+*.gmt
+*.csv.gz
+*.mtx.gz
+.ipynb_checkpoints/
+__pycache__/

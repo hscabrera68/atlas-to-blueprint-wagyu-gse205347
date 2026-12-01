@@ -1,0 +1,21 @@
+# Versions named in the revised manuscript; other packages follow Colab defaults
+scanpy==1.10.3
+anndata
+leidenalg
+python-igraph
+pydeseq2==0.6.0
+inmoose==0.9.1
+xgboost
+shap
+cobra
+networkx
+scikit-learn
+statsmodels
+patsy
+scipy
+pandas
+numpy
+matplotlib
+seaborn
+openpyxl
+requests
